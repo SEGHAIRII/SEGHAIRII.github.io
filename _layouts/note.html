@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="prose note">
+  <a class="back" href="{{ '/notes/' | relative_url }}">All notes</a>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">{{ page.topic }}, {{ page.date | date: "%-d %B %Y" }}{% if page.updated %} (updated {{ page.updated | date: "%-d %B %Y" }}){% endif %}</p>
+  <nav class="toc" aria-label="On this page" hidden></nav>
+  {{ content }}
+</article>

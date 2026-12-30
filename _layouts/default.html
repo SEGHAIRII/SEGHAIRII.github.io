@@ -1,31 +1,27 @@
----
-layout: compress
----
-
-{% include base_path %}
-
-<!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+{%- if page.math %}
+<link rel="stylesheet" href="{{ '/assets/katex/katex.min.css' | relative_url }}">
+{%- endif %}
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% include sidebar.html %}
+<main id="main">
+{{ content }}
+</main>
+{%- if page.math %}
+<script src="{{ '/assets/katex/katex.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/katex/auto-render.min.js' | relative_url }}"></script>
+{%- endif %}
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
 </html>

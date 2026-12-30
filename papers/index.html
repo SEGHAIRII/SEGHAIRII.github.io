@@ -1,0 +1,24 @@
+---
+layout: default
+title: Papers
+permalink: /papers/
+redirect_from: [/publications/, /publication/mlir-optim]
+---
+{%- assign all = site.publications | sort: "date" | reverse %}
+<section>
+  <h1>Papers</h1>
+  <ul class="items">
+    {%- for p in all %}{% unless p.thesis %}
+    {% include paper-item.html paper=p %}
+    {%- endunless %}{% endfor %}
+  </ul>
+</section>
+
+<section id="thesis">
+  <h2>Master's thesis</h2>
+  <ul class="items">
+    {%- for p in all %}{% if p.thesis %}
+    {% include paper-item.html paper=p %}
+    {%- endif %}{% endfor %}
+  </ul>
+</section>

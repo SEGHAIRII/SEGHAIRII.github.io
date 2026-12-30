@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="prose">
+  <a class="back" href="{{ '/papers/' | relative_url }}">All papers</a>
+  <h1>{{ page.title }}</h1>
+  {%- if page.authors %}<p class="authors">{{ page.authors | join: ", " | replace: site.author.name, "<strong>Abderraouf Seghairi</strong>" }}</p>{% endif %}
+  {%- if page.supervisors %}<p>Supervised by {{ page.supervisors }}</p>{% endif %}
+  <p class="meta">{{ page.venue }}, {{ page.date | date: "%Y" }}</p>
+  {% include paper-links.html paper=page %}
+  {%- assign abstract = content | strip %}
+  {%- if abstract != "" %}
+  <h2>Abstract</h2>
+  {{ content }}
+  {%- endif %}
+  {%- if page.citation %}
+  <h2>Cite this</h2>
+  <p class="citation">{{ page.citation }}</p>
+  {%- endif %}
+</article>

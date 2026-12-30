@@ -1,0 +1,21 @@
+# Newest first.
+- place: Jülich Research Center
+  where: Germany
+  role: Research intern
+  dates: July 2025 – present
+  text: Quantization and sparsity in state space models for edge and neuromorphic hardware, with Pr. Emre Neftci and Dr. Younes Bouhadjar.
+- place: New York University Abu Dhabi
+  where: UAE
+  role: Research intern
+  dates: May – September 2024
+  text: A Monte Carlo tree search autoscheduler for the MLIR compiler, with Pr. Riyadh Baghdadi.
+- place: LMCS laboratory, ESI
+  where: Algiers
+  role: Research intern
+  dates: January – June 2024
+  text: Hyperparameter optimization for image classifiers, with Pr. Malika Bessedik, Pr. Fatima Si Tayeb and Pr. Karima Benatchba.
+- place: Xpertsoft
+  where: Annaba, Algeria
+  role: Software engineering intern
+  dates: May – September 2023
+  text: Elasticsearch-based search for pharmaceutical software used by more than 1,500 customers.

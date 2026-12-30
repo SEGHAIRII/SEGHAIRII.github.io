@@ -1,0 +1,8 @@
+{%- assign n = include.note -%}
+<li class="row" data-topic="{{ n.topic | escape }}">
+  <p class="when">{{ n.date | date: "%B %Y" }}<br>{{ n.topic }}</p>
+  <div>
+    <h3><a href="{{ n.url | relative_url }}">{{ n.title }}</a></h3>
+    <p>{{ n.description }}</p>
+  </div>
+</li>

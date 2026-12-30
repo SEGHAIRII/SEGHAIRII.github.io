@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<section class="hero" id="intro">
+  <div>
+    <h1>{{ site.author.name }}</h1>
+    <p class="role">{{ site.author.role }} at {{ site.author.affiliation }}, {{ site.author.location }}</p>
+    <!-- Your introduction: edit freely -->
+    <p>I do research on quantization and sparsity in state space models, with the goal of running language models on edge and neuromorphic hardware.</p>
+    <p>I have also worked on an autoscheduler for the MLIR compiler at NYU Abu Dhabi, and on hyperparameter optimization for image classifiers at ESI.</p>
+    <p>My interests are large language models, neuromorphic computing, compilers and combinatorial optimization.</p>
+    <p class="links">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <a href="{{ site.author.cv | relative_url }}">CV</a>
+      <a href="{{ site.author.scholar | escape }}">Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="{{ site.author.linkedin }}">LinkedIn</a>
+      <a href="{{ site.author.researchgate }}">ResearchGate</a>
+    </p>
+  </div>
+  <div class="portrait"><img src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="880" height="1100"></div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="items">
+    {%- for job in site.data.experience %}
+    <li class="row">
+      <p class="when">{{ job.dates }}<br>{{ job.role }}</p>
+      <div>
+        <h3>{{ job.place }}, {{ job.where }}</h3>
+        <p>{{ job.text }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul class="items">
+    {%- for item in site.data.education %}
+    <li class="row">
+      <p class="when">{{ item.dates }}</p>
+      <div>
+        <h3>{{ item.place }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

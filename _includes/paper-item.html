@@ -1,0 +1,25 @@
+{%- assign p = include.paper -%}
+<li class="row">
+  <p class="when">{{ p.date | date: "%Y" }}</p>
+  <div>
+    <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    {%- if p.authors %}
+    <p>{{ p.authors | join: ", " | replace: site.author.name, "<strong>Abderraouf Seghairi</strong>" }}</p>
+    {%- endif %}
+    {%- if p.supervisors %}
+    <p>Supervised by {{ p.supervisors }}</p>
+    {%- endif %}
+    <p class="venue">{{ p.venue }}</p>
+    <div class="actions">
+      {% include paper-links.html paper=p %}
+      {%- if p.citation %}<button type="button" class="copy" data-copy="{{ p.citation | escape }}">Copy citation</button>{% endif %}
+    </div>
+    {%- assign abstract = p.content | strip %}
+    {%- if abstract != "" %}
+    <details class="abstract">
+      <summary>Abstract</summary>
+      <div>{{ p.content | markdownify }}</div>
+    </details>
+    {%- endif %}
+  </div>
+</li>

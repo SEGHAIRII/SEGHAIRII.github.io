@@ -1,0 +1,24 @@
+---
+layout: default
+title: Notes
+permalink: /notes/
+---
+<section>
+  <h1>Notes</h1>
+  {%- if site.notes.size == 0 %}<p>Nothing here yet.</p>{% endif %}
+  <div class="filter">
+    <div class="topic-buttons">
+      <button type="button" aria-pressed="true" data-topic="">All</button>
+      {%- assign topics = site.notes | group_by: "topic" | sort: "name" %}
+      {%- for t in topics %}
+      <button type="button" aria-pressed="false" data-topic="{{ t.name | escape }}">{{ t.name }}</button>
+      {%- endfor %}
+    </div>
+  </div>
+  <ul class="items">
+    {%- assign notes = site.notes | sort: "title" %}
+    {%- for n in notes %}
+    {% include note-item.html note=n %}
+    {%- endfor %}
+  </ul>
+</section>
