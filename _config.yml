@@ -8,10 +8,8 @@ lang: en
 author:
   name: Abderraouf Seghairi
   role: AI Researcher
-  affiliation: École Nationale Supérieure d'Informatique (ESI)
-  location: Algiers, Algeria
   photo: /images/portrait.jpg
-  cv: /files/cv.pdf
+  cv: https://drive.google.com/file/d/1qhUCRBsVEEXQsUaf5COy7jjb5AIzKKHD/view?usp=sharing
   email: raoufseghairi@gmail.com
   github: SEGHAIRII
   scholar: https://scholar.google.com/citations?user=5wIzFr0AAAAJ&hl=en

@@ -7,7 +7,7 @@ A small Jekyll site with no theme dependency. GitHub Pages builds it on every pu
 | Name, role, photo, links | `_config.yml` |
 | Introduction and interests | `index.html` |
 | Experience, education | `_data/experience.yml`, `_data/education.yml` |
-| CV | replace `files/cv.pdf` |
+| CV | the `cv` link in `_config.yml` |
 | Colours | the variables at the top of `assets/css/style.css` |
 
 **Add a note:** copy `_drafts/note-template.md` into `_notes/`, rename it and write in Markdown. The sidebar and notes page update themselves.

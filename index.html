@@ -4,7 +4,7 @@ layout: default
 <section class="hero" id="intro">
   <div>
     <h1>{{ site.author.name }}</h1>
-    <p class="role">{{ site.author.role }} at {{ site.author.affiliation }}, {{ site.author.location }}</p>
+    <p class="role">{{ site.author.role }}</p>
     <!-- Your introduction: edit freely -->
     <p>I do research on quantization and sparsity in state space models, with the goal of running language models on edge and neuromorphic hardware.</p>
     <p>I have also worked on an autoscheduler for the MLIR compiler at NYU Abu Dhabi, and on hyperparameter optimization for image classifiers at ESI.</p>
@@ -28,8 +28,12 @@ layout: default
     <li class="row">
       <p class="when">{{ job.dates }}<br>{{ job.role }}</p>
       <div>
-        <h3>{{ job.place }}, {{ job.where }}</h3>
-        <p>{{ job.text }}</p>
+        <h3>{{ job.place }}</h3>
+        <ul class="points">
+          {%- for point in job.points %}
+          <li>{{ point }}</li>
+          {%- endfor %}
+        </ul>
       </div>
     </li>
     {%- endfor %}

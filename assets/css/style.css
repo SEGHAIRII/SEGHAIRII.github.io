@@ -74,6 +74,9 @@ main>.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:
 .row h3{font-size:22px;line-height:1.35;margin-bottom:6px}
 .row h3 a{color:var(--ink);text-decoration-color:transparent;transition:color .2s,text-decoration-color .2s}
 .row h3 a:hover{color:var(--accent);text-decoration-color:currentColor}
+.points{padding-left:20px;list-style:disc}
+.points li+li{margin-top:6px}
+.points li::marker{color:var(--soft)}
 .when{color:var(--soft);font-size:16px;line-height:1.5;padding-top:4px}
 .venue{color:var(--accent)}
 .actions{display:flex;flex-wrap:wrap;gap:0 18px;align-items:center;margin-top:6px}

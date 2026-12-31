@@ -1,21 +1,25 @@
-# Newest first.
+# Newest first. Each point is one bullet.
+- place: Phazero
+  role: Machine Learning Engineer
+  dates: Oct 2026 – Present
+  points:
+    - Developed a bilingual (English/Arabic) agentic AI system for report writing for Oman’s Ministry of Commerce using vLLM, Agno, and RabbitMQ, with LLM agents that verify user claims against business data and draft report sections in under 20 seconds.
 - place: Jülich Research Center
-  where: Germany
-  role: Research intern
-  dates: July 2025 – present
-  text: Quantization and sparsity in state space models for edge and neuromorphic hardware, with Pr. Emre Neftci and Dr. Younes Bouhadjar.
+  role: Efficient Language Modeling Research Assistant
+  dates: Sep 2025 – Aug 2026
+  points:
+    - Developed a sparse and quantized state-space model that reduced effective computation by 60% while maintaining performance on language modeling and automatic speech recognition tasks.
+    - Developed the first fully parallel spiking state-space model, achieving state-of-the-art performance.
+    - Developed custom PyTorch, Triton, and CUDA kernels for fusing different operations, reducing intermediate memory usage and achieving a 1.2× speedup over the original PyTorch implementation.
+- place: Systems Design Methods Laboratory
+  role: AutoML Research Assistant
+  dates: Jan 2025 – Jun 2025
+  points:
+    - Developed a Neural Architecture Search pipeline to produce smaller computer vision models from pretrained networks.
+    - Froze the early layers and searched architectural hyperparameters for the remaining layers, reducing model size by 53% while improving accuracy by an average of 2 percentage points.
 - place: New York University Abu Dhabi
-  where: UAE
-  role: Research intern
-  dates: May – September 2024
-  text: A Monte Carlo tree search autoscheduler for the MLIR compiler, with Pr. Riyadh Baghdadi.
-- place: LMCS laboratory, ESI
-  where: Algiers
-  role: Research intern
-  dates: January – June 2024
-  text: Hyperparameter optimization for image classifiers, with Pr. Malika Bessedik, Pr. Fatima Si Tayeb and Pr. Karima Benatchba.
-- place: Xpertsoft
-  where: Annaba, Algeria
-  role: Software engineering intern
-  dates: May – September 2023
-  text: Elasticsearch-based search for pharmaceutical software used by more than 1,500 customers.
+  role: ML-driven Compiler Optimization Research Intern
+  dates: May 2024 – Sep 2024
+  points:
+    - Implemented custom MLIR dialect operations, compiler passes, and lowering logic using the C/C++ API to extend the optimization space explored by the compiler auto-scheduler.
+    - Used sampling-based search methods within the compiler auto-scheduler to optimize transformation orderings, achieving a 4% average runtime improvement.
